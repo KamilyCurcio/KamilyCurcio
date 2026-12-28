@@ -95,4 +95,4 @@ A análise de dados vai além da extração técnica de informações; trata-se 
 
 ---
 
-*Última atualização: Julho 2026* ⭐
+*Última atualização: Dezembro 2026* ⭐
